@@ -5,12 +5,15 @@ free
 
 
 paid
-https://www.aseprite.org/
-https://www.cosmigo.com/
+- https://www.aseprite.org/
+- https://www.cosmigo.com/
 
 
 
 
 
 communities/streamers
-https://www.twitch.tv/lumpytouch
+- https://www.twitch.tv/lumpytouch
+
+people
+- https://twitter.com/pixelhenk
