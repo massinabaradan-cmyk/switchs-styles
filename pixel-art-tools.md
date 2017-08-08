@@ -17,3 +17,7 @@ communities/streamers
 
 people
 - https://twitter.com/pixelhenk
+
+
+links
+- https://github.com/Siilwyn/awesome-pixel-art
