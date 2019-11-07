@@ -11,6 +11,9 @@ online
 
 
 free
+- http://www.pouet.net/prod.php?which=66976
+- http://www.pouet.net/prod.php?which=51865
+- https://www.piskelapp.com/download
 
 
 paid
