@@ -1,3 +1,5 @@
+up-resize without filtering https://lospec.com/pixel-art-scaler/
+
 Pixel Fonts
 http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/
 
