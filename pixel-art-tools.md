@@ -1,37 +1,22 @@
-up-resize without filtering https://lospec.com/pixel-art-scaler/
-
-Pixel Fonts
-http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/
-
---
-
-drawing lines
-http://deepnight.net/pixel-perfect-drawing/
-
---
-online
-
-
-free
+- pixel art tool https://www.pixelyz.com/
+- up-resize without filtering https://lospec.com/pixel-art-scaler/
+Pixel Fonts http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/
+- drawing lines http://deepnight.net/pixel-perfect-drawing/
+- 
+### free
 - http://www.pouet.net/prod.php?which=66976
 - http://www.pouet.net/prod.php?which=51865
 - https://www.piskelapp.com/download
 
-
-paid
+### paid
 - https://www.aseprite.org/
 - https://www.cosmigo.com/
 
-
-
-
-
-communities/streamers
+### communities/streamers
 - https://www.twitch.tv/lumpytouch
 
-people
+### people
 - https://twitter.com/pixelhenk
 
-
-links
+### links
 - https://github.com/Siilwyn/awesome-pixel-art
