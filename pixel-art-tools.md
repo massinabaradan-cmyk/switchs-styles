@@ -8,6 +8,9 @@ Pixel Fonts http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/
 - http://www.pouet.net/prod.php?which=51865
 - https://www.piskelapp.com/download
 
+# online editor
+- https://www.pixilart.com/draw
+
 ### paid
 - https://www.aseprite.org/
 - https://www.cosmigo.com/
