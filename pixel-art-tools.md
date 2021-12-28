@@ -23,3 +23,6 @@ Pixel Fonts http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/
 
 ### links
 - https://github.com/Siilwyn/awesome-pixel-art
+
+### flash alternatives
+- https://www.synfig.org/
