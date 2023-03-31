@@ -27,3 +27,7 @@ Pixel Fonts http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/
 
 ### flash alternatives
 - https://www.synfig.org/
+
+### Tutorials
+- https://saint11.org/blog/pixel-art-tutorials/
+- https://lospec.com/pixel-art-tutorials/tags/shading
