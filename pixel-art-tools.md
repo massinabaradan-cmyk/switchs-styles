@@ -29,5 +29,5 @@ Pixel Fonts http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/
 - https://www.synfig.org/
 
 ### Tutorials
+- https://lospec.com/pixel-art-tutorials/
 - https://saint11.org/blog/pixel-art-tutorials/
-- https://lospec.com/pixel-art-tutorials/tags/shading
