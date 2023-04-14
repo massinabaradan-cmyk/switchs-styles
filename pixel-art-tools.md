@@ -11,6 +11,7 @@ Pixel Fonts http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/
 # online editor
 - https://www.pixilart.com/draw
 - https://www.pixelicious.xyz/
+- https://www.stef.be/dpaint/
 
 ### paid
 - https://www.aseprite.org/
