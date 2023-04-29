@@ -32,3 +32,10 @@ Pixel Fonts http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/
 ### Tutorials
 - https://lospec.com/pixel-art-tutorials/
 - https://saint11.org/blog/pixel-art-tutorials/
+
+### Converter
+- https://www.pixelicious.xyz/
+
+### AI
+- https://civitai.com/models/34/all-in-one-pixel-model
+- https://civitai.com/models/21276/pixhell
