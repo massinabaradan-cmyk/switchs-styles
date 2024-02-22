@@ -2,7 +2,8 @@
 - up-resize without filtering https://lospec.com/pixel-art-scaler/
 Pixel Fonts http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/
 - drawing lines http://deepnight.net/pixel-perfect-drawing/
-- 
+- pixel art upscaling algorithm for clean rotations https://torcado.com/cleanEdge/
+
 ### free
 - http://www.pouet.net/prod.php?which=66976
 - http://www.pouet.net/prod.php?which=51865
