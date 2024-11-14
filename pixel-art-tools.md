@@ -42,3 +42,4 @@ Pixel Fonts http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/
 ### AI
 - https://civitai.com/models/34/all-in-one-pixel-model
 - https://civitai.com/models/21276/pixhell
+- https://github.com/WuZongWei6/Pixelization
